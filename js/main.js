@@ -54,9 +54,14 @@ document.addEventListener('DOMContentLoaded', () => {
     if (insertPNames[0]) insertPNames[0].textContent = groomFull;
     if (insertPNames[1]) insertPNames[1].textContent = brideFull;
 
+    const formatParentLine = (text, relation) => {
+      if (!text) return '';
+      return /^(Mrs\.|Mr\.|Smt\.|Shri|Late\b)/i.test(text.trim()) ? `${relation} ${text}` : text;
+    };
+
     const insertPRels = document.querySelectorAll('.insert-p-rel');
-    if (insertPRels[0] && couple.groomParents) insertPRels[0].textContent = `Son of ${couple.groomParents}`;
-    if (insertPRels[1] && couple.brideParents) insertPRels[1].textContent = `Daughter of ${couple.brideParents}`;
+    if (insertPRels[0] && couple.groomParents) insertPRels[0].textContent = formatParentLine(couple.groomParents, 'Son of');
+    if (insertPRels[1] && couple.brideParents) insertPRels[1].textContent = formatParentLine(couple.brideParents, 'Daughter of');
 
     const insertDetails = document.querySelectorAll('.insert-detail-text');
     if (insertDetails[0] && data.weddingDateFormatted) {
@@ -77,8 +82,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (heroBride) heroBride.textContent = brideFirst.toUpperCase();
 
     const heroParentRels = document.querySelectorAll('.hero-parent-relation');
-    if (heroParentRels[0] && couple.groomParents) heroParentRels[0].textContent = `Son of ${couple.groomParents}`;
-    if (heroParentRels[1] && couple.brideParents) heroParentRels[1].textContent = `Daughter of ${couple.brideParents}`;
+    if (heroParentRels[0] && couple.groomParents) heroParentRels[0].textContent = formatParentLine(couple.groomParents, 'Son of');
+    if (heroParentRels[1] && couple.brideParents) heroParentRels[1].textContent = formatParentLine(couple.brideParents, 'Daughter of');
 
     if (data.scratchCard) {
       const dayEl = document.querySelector('.revealed-day');
@@ -1183,7 +1188,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const siteUrl = isHttp ? window.location.href : '';
     const shlokaLine = data.shloka || '॥ श्री गणेशाय नमः ॥';
     const weddingDateLine = data.weddingDateFormatted || '';
-    const weddingTimeLine = (marriageEvent.time || '').trim();
+    const weddingTimeLine = (marriageEvent.time || '').trim().replace(/\bONWARDS$/i, 'Onwards');
     const dateTimeLine = weddingTimeLine ? `${weddingDateLine} · ${weddingTimeLine}` : weddingDateLine;
     const venueLine = venueShort || weddingVenueDisplay;
 
@@ -1191,7 +1196,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const shareLines = [
         shlokaLine,
         '',
-        `With the heavenly blessings of Lord Ganesha, you and your family are cordially invited to celebrate the wedding celebrations of ${coupleShort}!`,
+        `With the heavenly blessings of Lord Ganesha, you and your family are cordially invited to join the wedding celebrations of ${coupleShort}!`,
         '',
         ...(dateTimeLine ? [`📅 ${dateTimeLine}`] : []),
         ...(venueLine ? [`📍 ${venueLine}`] : []),

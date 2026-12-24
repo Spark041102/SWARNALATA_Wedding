@@ -11,8 +11,8 @@ const weddingData = {
     groomFirstName: 'Kamal',
     bride: 'Swarnalata Behera',
     brideFirstName: 'Swarnalata',
-    groomParents: 'Mrs. & Mr. groomParents',
-    brideParents: 'Mrs. & Mr. brideParents',
+    groomParents: "With the Blessings of the Groom's Family",
+    brideParents: 'With the Blessings of the Behera Family',
     monogram: 'KS'
   },
 
@@ -90,7 +90,7 @@ const weddingData = {
       dayDate: 'FRIDAY, 19TH FEBRUARY 2027',
       date: 'Friday, 19 Feb 2027',
       time: '04:00 P.M. ONWARDS',
-      venue: 'Swarna house or - Niwas',
+      venue: 'Swarna Niwas',
       address: 'Odisha',
       location: 'Odisha',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=Odisha%2C+India',
@@ -104,7 +104,7 @@ const weddingData = {
       dayDate: 'WEDNESDAY, 10TH FEBRUARY 2027',
       date: 'Wednesday, 10 Feb 2027',
       time: '04:00 P.M. ONWARDS',
-      venue: 'Shree Lawns',
+      venue: 'Venue to Be Announced',
       address: 'Odisha',
       location: 'Odisha',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=Odisha%2C+India',
@@ -118,7 +118,7 @@ const weddingData = {
       dayDate: 'WEDNESDAY, 10TH FEBRUARY 2027',
       date: 'Wednesday, 10 Feb 2027',
       time: '04:00 P.M. ONWARDS',
-      venue: 'Even i also Dont know which Lawns',
+      venue: 'Venue to Be Announced',
       address: 'Odisha',
       location: 'Odisha',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=Odisha%2C+India',
@@ -132,7 +132,7 @@ const weddingData = {
       dayDate: 'THURSDAY, 11TH FEBRUARY 2027',
       date: 'Thursday, 11 Feb 2027',
       time: '01:30 P.M. ONWARDS',
-      venue: 'Even i also Dont know which Lawns',
+      venue: 'Venue to Be Announced',
       address: 'Odisha',
       location: 'Odisha',
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=Odisha%2C+India',
@@ -145,7 +145,7 @@ const weddingData = {
   // Groom's Family Contacts
   contact: [
     {
-      name: 'Mr. moni',
+      name: 'Mr. Moni',
       phone: '+91 76870 32629',
       role: "Groom's Family"
     }
