@@ -1098,12 +1098,14 @@ body.envelope-opened .scroll-prompt-pill {
 }
 
 .revealed-day-num {
-  font-family: var(--font-heading);
-  font-size: 3rem;
-  font-weight: 700;
+  font-family: var(--font-body);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-size: 3.6rem;
+  font-weight: 600;
   color: var(--color-wine);
-  line-height: 1;
-  margin: 3px 0;
+  line-height: 0.95;
+  letter-spacing: 0.04em;
+  margin: 2px 0 4px;
 }
 
 .revealed-month-year {
